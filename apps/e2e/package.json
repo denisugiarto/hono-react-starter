@@ -42,9 +42,9 @@
     }
   },
   "devDependencies": {
-    "@better-auth/utils": "^0.5.1",
+    "@better-auth/utils": "^0.5.3",
     "@hono-react-starter/shared": "workspace:*",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
   }
 }
